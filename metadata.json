@@ -1,0 +1,7 @@
+{
+  "name": "Heli-Gesture",
+  "description": "A claymorphism 3D helicopter game controlled by hand gestures.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
